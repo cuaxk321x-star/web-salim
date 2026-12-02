@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yusuf Salim — Personal Portfolio</title>
+<meta name="description" content="Website pribadi Yusuf Salim — santri, student, dan football enthusiast. Profil, kegiatan, galeri, skills, dan karya.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-shell">
+    <a class="brand-lockup" href="index.html" aria-label="Yusuf Salim — Home">
+      <span class="brand-mark" aria-hidden="true"><span>YS</span><i></i></span>
+      <span class="brand-copy">
+        <span class="brand-name">Yusuf <em>Salim</em></span>
+        <span class="brand-sub">Personal Portfolio</span>
+      </span>
+    </a>
+    <nav class="nav-links nav-dock" aria-label="Navigasi utama">
+      <div class="nav-side">
+        <a href="provile2.html">Profile</a>
+        <a href="kegiatan2.html">Kegiatan</a>
+        <a href="foto2.html">Gallery</a>
+      </div>
+      <a class="nav-home active" href="index.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h13V9.5"/></svg>Home</a>
+      <div class="nav-side">
+        <a href="skills2.html">Skills</a>
+        <a href="project2.html">Projects</a>
+        <a href="puisi2.html">Filosofi</a>
+      </div>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary btn-sm" href="mailtoo2.html">Let's Talk</a>
+      <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a class="active" href="index.html">Home</a>
+  <a href="provile2.html">Profile</a>
+  <a href="kegiatan2.html">Kegiatan</a>
+  <a href="foto2.html">Gallery</a>
+  <a href="skills2.html">Skills</a>
+  <a href="project2.html">Projects</a>
+  <a href="puisi2.html">Filosofi</a>
+  <a href="mailtoo2.html">Contact</a>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true">
+    <canvas data-hero-bg></canvas>
+    <div class="hero-bg-noise"></div>
+  </div>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="greet"><span class="pulse"></span> Hello There!</div>
+      <h1>I'm <span class="accent">Yusuf Salim.</span></h1>
+      <div class="hero-role">Santri, Student &amp; Football Enthusiast</div>
+      <p class="hero-copy">
+        Saya seorang santri kelas 12 yang terus belajar, berkembang, dan berusaha
+        meraih cita-cita. Website ini berisi profil, pengalaman, kegiatan,
+        kemampuan, dan karya saya.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="project2.html">
+          View My Work
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="mailtoo2.html">Let's Connect</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="avatar-ring">
+        <img src="assets/img/hero-portrait.jpg" alt="Yusuf Salim">
+      </div>
+      <div class="hero-chip">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        Based in Palembang
+      </div>
+      <div class="hero-badge">
+        <strong>Santri Kelas 12</strong>
+        <span>Taisiruarrahman Boarding School</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span class="marquee-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4Z"/></svg>Personal Portfolio</span>
+    <span class="marquee-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4Z"/></svg>Web Development</span>
+    <span class="marquee-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4Z"/></svg>Creative Design</span>
+    <span class="marquee-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4Z"/></svg>Football</span>
+    <span class="marquee-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4Z"/></svg>Photography</span>
+    <span class="marquee-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4Z"/></svg>Public Speaking</span>
+    <span class="marquee-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4Z"/></svg>Islamic Studies</span>
+    <span class="marquee-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4Z"/></svg>Teamwork</span>
+    <span class="marquee-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4Z"/></svg>Personal Portfolio</span>
+    <span class="marquee-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4Z"/></svg>Web Development</span>
+    <span class="marquee-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4Z"/></svg>Creative Design</span>
+    <span class="marquee-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4Z"/></svg>Football</span>
+    <span class="marquee-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4Z"/></svg>Photography</span>
+    <span class="marquee-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4Z"/></svg>Public Speaking</span>
+    <span class="marquee-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4Z"/></svg>Islamic Studies</span>
+    <span class="marquee-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4Z"/></svg>Teamwork</span>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <span class="eyebrow">About me</span>
+      <h2 class="section-title">A santri who <span class="accent">keeps learning.</span></h2>
+    </div>
+    <div class="about-copy reveal d1">
+      <p>
+        Selamat datang di website pribadi saya. Saya Yusuf Salim, seorang santri
+        yang terus belajar, berkembang, dan berusaha meraih cita-cita. Website ini
+        berisi profil, pengalaman, kegiatan, kemampuan, dan karya saya.
+      </p>
+      <p>
+        Sebagai seorang santri, saya belajar tentang kedisiplinan, tanggung jawab,
+        akhlak, serta pentingnya menghargai orang lain. Saya percaya bahwa
+        kesuksesan dibangun melalui usaha, doa, dan konsistensi.
+      </p>
+      <p>
+        Di luar kegiatan pondok, saya menyalurkan energi melalui sepak bola,
+        desain, dan dunia web. Setiap pengalaman saya jadikan ruang untuk tumbuh
+        menjadi pribadi yang lebih baik dari hari kemarin.
+      </p>
+      <div class="about-stats">
+        <div class="stat"><strong>12</strong><span>Kelas</span></div>
+        <div class="stat"><strong>3+</strong><span>Tahun di Pondok</span></div>
+        <div class="stat"><strong>8+</strong><span>Kegiatan</span></div>
+        <div class="stat"><strong>4</strong><span>Bidang Minat</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="about-gallery reveal">
+      <figure>
+        <img src="assets/img/thumbs/potret-sungai.jpg" alt="Yusuf Salim di tepi sungai" loading="lazy" decoding="async">
+        <figcaption>Di tepi sungai &mdash; 2026</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/thumbs/renang-02.jpg" alt="Bermain di sungai" loading="lazy" decoding="async">
+        <figcaption>Bermain di air</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/thumbs/futsal-03.jpg" alt="Futsal bersama tim" loading="lazy" decoding="async">
+        <figcaption>Di lapangan futsal</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/thumbs/warung-04.jpg" alt="Kebersamaan di warung" loading="lazy" decoding="async">
+        <figcaption>Kebersamaan di warung</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/thumbs/apel-01.jpg" alt="Apel pagi santri" loading="lazy" decoding="async">
+        <figcaption>Apel pagi</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">What I do</span>
+      <h2 class="section-title">Skills I keep <span class="accent">sharpening.</span></h2>
+      <p>
+        Hal-hal yang saya pelajari dan kerjakan setiap hari &mdash; dari menulis
+        baris kode sampai membangun kerja sama di lapangan.
+      </p>
+      <div class="chips">
+        <span class="chip">Web Development</span>
+        <span class="chip">UI &amp; Visual Design</span>
+        <span class="chip">Football</span>
+        <span class="chip">Public Speaking</span>
+      </div>
+    </div>
+
+    <div class="services-grid">
+      <article class="service-card reveal">
+        <span class="index">01</span>
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-5 6 5 6M16 6l5 6-5 6"/></svg>
+        </div>
+        <h3>Web Development</h3>
+        <div class="rule"></div>
+        <p>
+          Membangun halaman web yang rapi dan responsif dengan HTML dan CSS,
+          mulai dari struktur dasar hingga tampilan yang nyaman digunakan.
+        </p>
+      </article>
+
+      <article class="service-card reveal d1">
+        <span class="index">02</span>
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+        </div>
+        <h3>Creative Design</h3>
+        <div class="rule"></div>
+        <p>
+          Mengembangkan kreativitas dalam menyusun visual, memilih warna, dan
+          membuat desain yang komunikatif serta enak dilihat.
+        </p>
+      </article>
+
+      <article class="service-card reveal">
+        <span class="index">03</span>
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 5h-5L8 10Z"/></svg>
+        </div>
+        <h3>Football</h3>
+        <div class="rule"></div>
+        <p>
+          Melatih disiplin, sportivitas, dan kerja sama tim di lapangan.
+          Setiap pertandingan adalah pelajaran tentang proses dan kesabaran.
+        </p>
+      </article>
+
+      <article class="service-card reveal d1">
+        <span class="index">04</span>
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 19v3"/></svg>
+        </div>
+        <h3>Public Speaking</h3>
+        <div class="rule"></div>
+        <p>
+          Berlatih menyampaikan ide dengan percaya diri melalui kegiatan
+          pondok, ceramah, dan presentasi di depan teman-teman.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MOMENTS ============ -->
+<section class="section-tight" id="moments">
+  <div class="wrap">
+    <div class="section-head center reveal" style="margin-bottom:40px">
+      <span class="eyebrow">Snapshots</span>
+      <h2 class="section-title">My <span class="accent">Moments</span></h2>
+      <p>Beberapa dokumentasi kegiatan dan pengalaman yang saya lewati.</p>
+    </div>
+  </div>
+  <div class="strip-marquee reveal">
+    <div class="strip-track">
+      <figure><img src="assets/img/thumbs/renang-01.jpg" alt="Renang di sungai" loading="lazy"><figcaption>Renang di Sungai</figcaption></figure>
+      <figure><img src="assets/img/thumbs/futsal-05.jpg" alt="Latihan futsal" loading="lazy"><figcaption>Latihan Futsal</figcaption></figure>
+      <figure><img src="assets/img/thumbs/warung-02.jpg" alt="Kopi dan cerita" loading="lazy"><figcaption>Kopi &amp; Cerita</figcaption></figure>
+      <figure><img src="assets/img/thumbs/selebrasi-01.jpg" alt="Selebrasi tim" loading="lazy"><figcaption>Selebrasi Tim</figcaption></figure>
+      <figure><img src="assets/img/thumbs/kemah-01.jpg" alt="Kemah bersama" loading="lazy"><figcaption>Kemah Bersama</figcaption></figure>
+      <figure><img src="assets/img/thumbs/apel-01.jpg" alt="Apel pagi" loading="lazy"><figcaption>Apel Pagi</figcaption></figure>
+      <figure><img src="assets/img/thumbs/trofi-02.jpg" alt="Piala bersama" loading="lazy"><figcaption>Piala Bersama</figcaption></figure>
+      <figure><img src="assets/img/thumbs/pramuka-02.jpg" alt="Prajurit tintip" loading="lazy"><figcaption>Prajurit Tintip</figcaption></figure>
+      <figure><img src="assets/img/thumbs/alam-01.jpg" alt="Kabut pagi" loading="lazy"><figcaption>Kabut Pagi</figcaption></figure>
+      <figure><img src="assets/img/thumbs/ceramah-01.jpg" alt="Ceramah" loading="lazy"><figcaption>Ceramah</figcaption></figure>
+      <figure><img src="assets/img/thumbs/diskusi-01.jpg" alt="Diskusi bersama" loading="lazy"><figcaption>Diskusi Bersama</figcaption></figure>
+      <figure><img src="assets/img/thumbs/potret-sungai.jpg" alt="Potret di tepi sungai" loading="lazy"><figcaption>Potret di Tepi Sungai</figcaption></figure>
+      <figure><img src="assets/img/thumbs/renang-01.jpg" alt="Renang di sungai" loading="lazy"><figcaption>Renang di Sungai</figcaption></figure>
+      <figure><img src="assets/img/thumbs/futsal-05.jpg" alt="Latihan futsal" loading="lazy"><figcaption>Latihan Futsal</figcaption></figure>
+      <figure><img src="assets/img/thumbs/warung-02.jpg" alt="Kopi dan cerita" loading="lazy"><figcaption>Kopi &amp; Cerita</figcaption></figure>
+      <figure><img src="assets/img/thumbs/selebrasi-01.jpg" alt="Selebrasi tim" loading="lazy"><figcaption>Selebrasi Tim</figcaption></figure>
+      <figure><img src="assets/img/thumbs/kemah-01.jpg" alt="Kemah bersama" loading="lazy"><figcaption>Kemah Bersama</figcaption></figure>
+      <figure><img src="assets/img/thumbs/apel-01.jpg" alt="Apel pagi" loading="lazy"><figcaption>Apel Pagi</figcaption></figure>
+      <figure><img src="assets/img/thumbs/trofi-02.jpg" alt="Piala bersama" loading="lazy"><figcaption>Piala Bersama</figcaption></figure>
+      <figure><img src="assets/img/thumbs/pramuka-02.jpg" alt="Prajurit tintip" loading="lazy"><figcaption>Prajurit Tintip</figcaption></figure>
+      <figure><img src="assets/img/thumbs/alam-01.jpg" alt="Kabut pagi" loading="lazy"><figcaption>Kabut Pagi</figcaption></figure>
+      <figure><img src="assets/img/thumbs/ceramah-01.jpg" alt="Ceramah" loading="lazy"><figcaption>Ceramah</figcaption></figure>
+      <figure><img src="assets/img/thumbs/diskusi-01.jpg" alt="Diskusi bersama" loading="lazy"><figcaption>Diskusi Bersama</figcaption></figure>
+      <figure><img src="assets/img/thumbs/potret-sungai.jpg" alt="Potret di tepi sungai" loading="lazy"><figcaption>Potret di Tepi Sungai</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPLORE PAGES ============ -->
+<section class="section" id="explore">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Selected pages</span>
+      <h2 class="section-title">Explore My <span class="accent">Website</span></h2>
+      <p>Klik setiap baris untuk melihat ringkasan halaman sebelum membukanya.</p>
+    </div>
+
+    <div class="work-list">
+      <article class="work-item reveal">
+        <div class="work-head" role="button" tabindex="0">
+          <span class="work-no">01</span>
+          <span class="work-title">Profile &amp; Biodata</span>
+          <span class="work-tags"><span class="tag">Personal</span><span class="tag">Journey</span></span>
+          <span class="work-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+        </div>
+        <div class="work-body"><div>
+          <div class="work-content">
+            <img src="assets/img/thumbs/potret-sungai.jpg" alt="Profile Yusuf Salim" loading="lazy" decoding="async">
+            <div>
+              <h4>Kenali saya lebih dekat</h4>
+              <p>Biodata, perjalanan hidup, passion, dan motto yang saya pegang sehari-hari.</p>
+              <a class="link-arrow" href="provile2.html">Buka Profile <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+          </div>
+        </div></div>
+      </article>
+
+      <article class="work-item reveal">
+        <div class="work-head" role="button" tabindex="0">
+          <span class="work-no">02</span>
+          <span class="work-title">Kegiatan Sehari-hari</span>
+          <span class="work-tags"><span class="tag">Activities</span><span class="tag">Pondok</span></span>
+          <span class="work-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+        </div>
+        <div class="work-body"><div>
+          <div class="work-content">
+            <img src="assets/img/thumbs/pondok-01.jpg" alt="Kegiatan santri" loading="lazy" decoding="async">
+            <div>
+              <h4>Aktivitas dan pengalaman</h4>
+              <p>Kegiatan pendidikan, keagamaan, olahraga, dan kebersamaan selama di pondok.</p>
+              <a class="link-arrow" href="kegiatan2.html">Buka Kegiatan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+          </div>
+        </div></div>
+      </article>
+
+      <article class="work-item reveal">
+        <div class="work-head" role="button" tabindex="0">
+          <span class="work-no">03</span>
+          <span class="work-title">Photo Gallery</span>
+          <span class="work-tags"><span class="tag">Gallery</span><span class="tag">Moments</span></span>
+          <span class="work-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+        </div>
+        <div class="work-body"><div>
+          <div class="work-content">
+            <img src="assets/img/thumbs/selebrasi-01.jpg" alt="Galeri foto" loading="lazy" decoding="async">
+            <div>
+              <h4>Setiap foto punya cerita</h4>
+              <p>Kumpulan dokumentasi momen, latihan, dan kebersamaan dalam satu galeri.</p>
+              <a class="link-arrow" href="foto2.html">Buka Gallery <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+          </div>
+        </div></div>
+      </article>
+
+      <article class="work-item reveal">
+        <div class="work-head" role="button" tabindex="0">
+          <span class="work-no">04</span>
+          <span class="work-title">Skills &amp; Abilities</span>
+          <span class="work-tags"><span class="tag">Skills</span><span class="tag">Growth</span></span>
+          <span class="work-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+        </div>
+        <div class="work-body"><div>
+          <div class="work-content">
+            <img src="assets/img/thumbs/belajar-01.jpg" alt="Belajar dan berkarya" loading="lazy" decoding="async">
+            <div>
+              <h4>Terus mengasah kemampuan</h4>
+              <p>Kemampuan teknis, soft skill, dan tools yang saya gunakan untuk berkarya.</p>
+              <a class="link-arrow" href="skills2.html">Buka Skills <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+          </div>
+        </div></div>
+      </article>
+
+      <article class="work-item reveal">
+        <div class="work-head" role="button" tabindex="0">
+          <span class="work-no">05</span>
+          <span class="work-title">Selected Projects</span>
+          <span class="work-tags"><span class="tag">Projects</span><span class="tag">Karya</span></span>
+          <span class="work-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+        </div>
+        <div class="work-body"><div>
+          <div class="work-content">
+            <img src="assets/img/thumbs/pertandingan-futsal.jpg" alt="Projects" loading="lazy" decoding="async">
+            <div>
+              <h4>Karya dan hasil belajar</h4>
+              <p>Kumpulan project yang saya kerjakan sebagai bagian dari proses belajar.</p>
+              <a class="link-arrow" href="project2.html">Buka Projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+          </div>
+        </div></div>
+      </article>
+
+      <article class="work-item reveal">
+        <div class="work-head" role="button" tabindex="0">
+          <span class="work-no">06</span>
+          <span class="work-title">Prinsip &amp; Filosofi</span>
+          <span class="work-tags"><span class="tag">Values</span><span class="tag">Motto</span></span>
+          <span class="work-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+        </div>
+        <div class="work-body"><div>
+          <div class="work-content">
+            <img src="assets/img/thumbs/ngopi-01.jpg" alt="Filosofi hidup" loading="lazy" decoding="async">
+            <div>
+              <h4>Nilai yang saya pegang</h4>
+              <p>Prinsip hidup, motivasi, dan filosofi yang menjadi arah setiap langkah.</p>
+              <a class="link-arrow" href="puisi2.html">Buka Filosofi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+          </div>
+        </div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TOOLS ============ -->
+<section class="section" id="tools">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Toolbox</span>
+      <h2 class="section-title">Tools I <span class="accent">Work With</span></h2>
+      <p>Alat yang membantu saya belajar, membuat konten, dan membangun karya.</p>
+    </div>
+    <div class="tools-grid">
+      <div class="tool reveal"><span class="tool-mark">H</span><div><strong>HTML</strong><small>Struktur web</small></div></div>
+      <div class="tool reveal"><span class="tool-mark">C</span><div><strong>CSS</strong><small>Tampilan &amp; layout</small></div></div>
+      <div class="tool reveal"><span class="tool-mark">JS</span><div><strong>JavaScript</strong><small>Interaksi halaman</small></div></div>
+      <div class="tool reveal"><span class="tool-mark">F</span><div><strong>Figma</strong><small>Desain antarmuka</small></div></div>
+      <div class="tool reveal"><span class="tool-mark">Cv</span><div><strong>Canva</strong><small>Desain visual</small></div></div>
+      <div class="tool reveal"><span class="tool-mark">Ps</span><div><strong>Photoshop</strong><small>Editing foto</small></div></div>
+      <div class="tool reveal"><span class="tool-mark">Cc</span><div><strong>CapCut</strong><small>Editing video</small></div></div>
+      <div class="tool reveal"><span class="tool-mark">G</span><div><strong>Git</strong><small>Versioning</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section" id="experience">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Resume</span>
+      <h2 class="section-title">Experience &amp; <span class="accent">Education</span></h2>
+      <p>Perjalanan belajar dan pengalaman yang membentuk cara saya berpikir.</p>
+    </div>
+    <div class="timeline reveal">
+      <div class="tl-row">
+        <div>
+          <div class="tl-role">Santri &amp; Pelajar</div>
+          <div class="tl-org">Taisiruarrahman Boarding School</div>
+        </div>
+        <div class="tl-date">2023 &mdash; Sekarang</div>
+      </div>
+      <div class="tl-row">
+        <div>
+          <div class="tl-role">Teknologi Informasi dan Komunikasi</div>
+          <div class="tl-org">Kelas 12 &mdash; Jurusan TIK</div>
+        </div>
+        <div class="tl-date">2024 &mdash; Sekarang</div>
+      </div>
+      <div class="tl-row">
+        <div>
+          <div class="tl-role">Football Player</div>
+          <div class="tl-org">Tim Futsal &amp; Sepak Bola Pondok</div>
+        </div>
+        <div class="tl-date">2021 &mdash; Sekarang</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta">
+  <div class="wrap">
+    <h2>Ready to Build<br>Something <span class="accent">Great?</span></h2>
+    <p>Saya terbuka untuk kolaborasi, diskusi, dan pengalaman baru yang bermanfaat.</p>
+    <a class="btn btn-primary" href="mailtoo2.html">
+      Get In Touch
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+    </a>
+    <div class="note">Tersedia untuk kolaborasi dan kegiatan positif</div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html">Yusuf <em>Salim</em></a>
+        <p class="footer-tag">
+          Santri, student, dan football enthusiast. Belajar, berkarya, dan tumbuh
+          satu langkah setiap hari.
+        </p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="provile2.html">Profile</a>
+          <a href="kegiatan2.html">Kegiatan</a>
+          <a href="foto2.html">Gallery</a>
+          <a href="skills2.html">Skills</a>
+          <a href="project2.html">Projects</a>
+          <a href="puisi2.html">Filosofi</a>
+          <a href="mailtoo2.html">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <div class="footer-contact">
+          <a href="mailto:yusufsalim@email.com">yusufsalim@email.com</a>
+          <span>Palembang, Indonesia</span>
+          <span>Taisiruarrahman Boarding School</span>
+          <span>Instagram: @YS_ALIM</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Yusuf Salim. All rights reserved.</span>
+      <span>Always learning. Always creating.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+const navToggle = document.querySelector('.nav-toggle');
+const mobileMenu = document.getElementById('mobileMenu');
+if (navToggle && mobileMenu) {
+  navToggle.addEventListener('click', () => {
+    const open = mobileMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open);
+  });
+}
+
+document.querySelectorAll('.work-head').forEach(head => {
+  const toggle = () => head.closest('.work-item').classList.toggle('open');
+  head.addEventListener('click', toggle);
+  head.addEventListener('keydown', e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+  });
+});
+</script>
+<script src="polish.js"></script>
+<script src="text-reveal.js"></script>
+<script src="cursor.js"></script>
+<script src="hero-bg.js"></script>
+
+</body>
+</html>
